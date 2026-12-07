@@ -1,0 +1,10 @@
+PackageIdentifier: DeltaMonopolyTeam.DeltaMonopoly
+PackageVersion: 1.0.5
+PackageLocale: zh-TW
+Publisher: Delta Monopoly Team
+PackageName: Delta Monopoly
+PackageUrl: https://github.com/hanson722722-afk/delta-monopoly
+License: MIT
+ShortDescription: 《大富翁：三角洲行動篇》Windows 桌面版
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
