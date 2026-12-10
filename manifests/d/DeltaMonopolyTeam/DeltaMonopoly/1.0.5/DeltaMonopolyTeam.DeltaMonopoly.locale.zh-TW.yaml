@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+PackageIdentifier: DeltaMonopolyTeam.DeltaMonopoly
+PackageVersion: 1.0.5
+PackageLocale: zh-TW
+Publisher: Delta Monopoly Team
+PackageName: Delta Monopoly
+PackageUrl: https://github.com/hanson722722-afk/delta-monopoly
+License: MIT
+ShortDescription: 以《三角洲行動》為主題的大富翁 Windows 桌面遊戲。
+ReleaseNotesUrl: https://github.com/hanson722722-afk/delta-monopoly/releases/tag/1.0.5
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
